@@ -1,12 +1,11 @@
-👋🏾 Hi, I'm **Kaleb Dawit**
+# 👋🏾 Hi, I'm **Kaleb Dawit**
 
-I build clean, modern, and user-friendly digital experiences.
+## I build clean, modern, and user-friendly digital experiences.
 
-🚀 What I Do
+### 🚀 What I Do
 - 🌐 Developer
 - 🎨 Designer
 - 📈 Digital Marketer
-
 ## 🌐 Socials
 
 [![Website](https://img.shields.io/badge/kalebdawit.vercel.app-Website-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://kalebdawit.vercel.app)
