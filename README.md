@@ -9,7 +9,7 @@ I build clean, modern, and user-friendly digital experiences.
 
 ## 🌐 Socials
 
-[![Website](https://img.shields.io/badge/Website-Visit-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://kalebdawit.vercel.app)
+[![Website](https://img.shields.io/badge/kalebdawit.vercel.app-Website-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://kalebdawit.vercel.app)
 
 [![Behance](https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/KalebDawitDesigns)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/1116810198443638874)
