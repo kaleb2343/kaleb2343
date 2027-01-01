@@ -6,7 +6,7 @@
 - 🌐 Developer
 - 🎨 Designer
 - 📈 Digital Marketer
-## 🌐 Socials      
+## 🌐 Socials       
 
 [![Website](https://img.shields.io/badge/kalebdawit.vercel.app-Website-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://kalebdawit.vercel.app)
 
